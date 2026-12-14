@@ -1,8 +1,18 @@
 public class House
 {
     //create 4 instance variables (one String, one boolean, two integers)
-
+    String address;
+    boolean forSale;
+    int numBedrooms;
+    int footage;
     //create a default constructor
+    public House() 
+    {
+        address = tempAdress;
+        forSale = tempForSale;
+        numBedrooms = tempNumBedrooms;
+        footage = tempNumFoorage;
+    }
 
     //create a constructor
 
