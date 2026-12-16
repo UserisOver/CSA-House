@@ -1,6 +1,6 @@
-/*  Name:
+/*  Name: Bryce Mays
     Assignment: House Project Midterm
-    Date:
+    Date: 12/14/2026
  */
 
 public class HouseRunner
@@ -9,16 +9,20 @@ public class HouseRunner
     {
         
         //create 3 house objects (one with default values)
+        House house1 = new House();
+        House house2 = new House("431 Midwood Way", true, 5, 3000);
+        House house3 = new House("8788 Cronic Bliss Drive", true, 2, 1300);
+
 
         //compare two houses to each other and print the result
-
+        System.out.println(house1.equals(house2));
         //print one of the houses' instance variables
-
+        System.out.println(house3.getAddress());
         //change an instance variable for one of the houses
-
+        house1.setFootage(752);
+        
         //print one of the houses' descriptions
-
-
+        System.out.println(house2);
     }
 }
 
